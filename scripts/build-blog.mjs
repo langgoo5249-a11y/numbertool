@@ -672,6 +672,10 @@ written.push('faq.html');
    4. RSS /rss.xml
    ============================================================ */
 const rfc822 = (d) => new Date(d + 'T09:00:00+08:00').toUTCString();
+const latestDate = byDateDesc.reduce(
+  (m, s) => (posts[s].updated && posts[s].updated > m ? posts[s].updated : posts[s].date > m ? posts[s].date : m),
+  byDateDesc.length ? posts[byDateDesc[0]].date : ''
+);
 const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -679,6 +683,7 @@ const rss = `<?xml version="1.0" encoding="UTF-8"?>
     <link>${ORIGIN}/blog/</link>
     <description>号码标记查询、标记清除、号码认证与归属地查询的深度文章。</description>
     <language>zh-CN</language>
+    <lastBuildDate>${rfc822(latestDate)}</lastBuildDate>
     <atom:link href="${ORIGIN}/rss.xml" rel="self" type="application/rss+xml" />
 ${byDateDesc
   .map(
@@ -702,8 +707,8 @@ written.push('rss.xml');
    5. sitemap.xml（含 blog 与 faq，lastmod 用真实日期）
    ============================================================ */
 const staticPages = [
-  ['/', '2026-09-19', '1.0', 'daily'],
-  ['/blog/', '2026-09-19', '0.9', 'daily'],
+  ['/', latestDate, '1.0', 'daily'],
+  ['/blog/', latestDate, '0.9', 'daily'],
   ['/tools/marking-check.html', '2026-09-29', '0.9', 'monthly'],
   ['/tools/marking-clear.html', '2026-09-29', '0.9', 'monthly'],
   ['/tools/two-factor-verify.html', '2026-09-29', '0.9', 'monthly'],
@@ -741,6 +746,36 @@ ${byDateDesc
 `;
 fs.writeFileSync(path.join(PUB, 'sitemap.xml'), sitemap, 'utf8');
 written.push('sitemap.xml');
+
+/* ============================================================
+   6. 首页新鲜度：最新文章卡片 / 篇数 / dateModified 同步
+   ============================================================ */
+{
+  const homePath = path.join(PUB, 'index.html');
+  let home = fs.readFileSync(homePath, 'utf8');
+  const latest = byDateDesc.slice(0, 6);
+
+  const cards = latest
+    .map(
+      (s) => `      <a class="bcard" href="blog/${s}.html">
+        <time class="bdate" datetime="${posts[s].date}">${posts[s].date}</time>
+        <h3>${escAttr(posts[s].title)}</h3>
+        <p>${escAttr(posts[s].excerpt)}</p>
+        <div class="btags">${posts[s].tags.slice(0, 3).map((t) => `<span>${escAttr(t)}</span>`).join('')}</div>
+      </a>`
+    )
+    .join('\n');
+
+  home = home.replace(
+    /(<!-- home:latest-posts:start -->)[\s\S]*?(<!-- home:latest-posts:end -->)/,
+    `$1\n    <div class="bloglist">\n${cards}\n    </div>\n    $2`
+  );
+  home = home.replace(/(号码百科：)\d+( 篇，)/, `$1${slugs.length}$2`);
+  home = home.replace(/(查看全部 )\d+( 篇 →)/, `$1${slugs.length}$2`);
+  home = home.replace(/("dateModified"\s*:\s*")[^"]+(")/, `$1${latestDate}$2`);
+  fs.writeFileSync(homePath, home, 'utf8');
+  written.push('index.html（首页最新文章与新鲜度同步）');
+}
 
 console.log('WROTE ' + written.length + ' files:');
 written.forEach((w) => console.log('  ' + w));
