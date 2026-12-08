@@ -20,44 +20,44 @@
 
 - https://www.524900.xyz/
 - https://www.524900.xyz/blog/
-- https://www.524900.xyz/tools/marking-check.html
-- https://www.524900.xyz/tools/marking-clear.html
-- https://www.524900.xyz/guide/how-to-check.html
-- https://www.524900.xyz/faq.html
-- https://www.524900.xyz/tools/legal-number-verify.html
-- https://www.524900.xyz/tools/attribution.html
-- https://www.524900.xyz/tools/two-factor-verify.html
-- https://www.524900.xyz/tools/name-mobile-check.html
-- https://www.524900.xyz/about.html
+- https://www.524900.xyz/tools/marking-check
+- https://www.524900.xyz/tools/marking-clear
+- https://www.524900.xyz/guide/how-to-check
+- https://www.524900.xyz/faq
+- https://www.524900.xyz/tools/legal-number-verify
+- https://www.524900.xyz/tools/attribution
+- https://www.524900.xyz/tools/two-factor-verify
+- https://www.524900.xyz/tools/name-mobile-check
+- https://www.524900.xyz/about
 
 ## 号码百科 · 26 篇文章
 
-- https://www.524900.xyz/blog/2026-delivery-rider-number-marking-removal.html — 外卖电话被标记怎么消除？骑手快递员号码申诉与防标记全流程
-- https://www.524900.xyz/blog/2026-number-marking-query-vs-clear.html — 号码标记查询和清除的区别：为什么先查再清
-- https://www.524900.xyz/blog/2026-how-to-free-check-marked-number.html — 手机号被标记了怎么免费查？标准自查顺序
-- https://www.524900.xyz/blog/2026-free-number-marking-query.html — 号码标记免费查询汇总：各大平台入口与区别
-- https://www.524900.xyz/blog/2026-check-if-number-is-self.html — 查手机号是不是本人？被冒用如何自查与处理
-- https://www.524900.xyz/blog/2026-mobile-realname-check-guide.html — 手机号实名认证查询怎么查？官方渠道与隐私边界
-- https://www.524900.xyz/blog/2026-mobile-name-verify-what-is.html — 号码+名字核验是什么？手机号姓名一致性核验科普
-- https://www.524900.xyz/blog/2026-legal-representative-number-verification-guide.html — 法人号码核验怎么做？企业法人手机号验证的 4 种方式与驳回避坑（2026）
-- https://www.524900.xyz/blog/2026-phone-two-factor-verification-guide.html — 号码二要素验证是什么？手机号+姓名核验的原理、场景与免费预检（2026）
-- https://www.524900.xyz/blog/2026-phone-number-attribution-lookup-guide.html — 手机号归属地查询准确吗？携号转网后为什么显示不准，号码段归属怎么查才靠谱
-- https://www.524900.xyz/blog/2026-landline-marking-removal-guide.html — 座机号码被标成骚扰电话？固话标记清除：360、腾讯、12321分渠道申诉实操
-- https://www.524900.xyz/blog/2026-scam-marking-removal-guide.html — 号码被标记"疑似诈骗"怎么消除？涉诈标记申诉与反诈中心复通全流程
-- https://www.524900.xyz/blog/2026-mvno-number-segment-marking-clear-guide.html — 170/171号段被标记骚扰电话？虚商号码误标与消除全指南
-- https://www.524900.xyz/blog/2026-number-false-marking-guide.html — 没打过电话却被标成骚扰电话？号码误标真相与清除指南
-- https://www.524900.xyz/blog/2026-carrier-network-interception-guide.html — 标记全清除了电话还是打不通？运营商网络侧拦截排查
-- https://www.524900.xyz/blog/2026-phone-marking-recurrence-after-clearance.html — 号码标记清除后为何又会复标？826个号码追踪发现
-- https://www.524900.xyz/blog/2026-ai-marking-algorithm-rules-guide.html — 号码为什么被AI自动标记？2026年标记算法规则拆解
-- https://www.524900.xyz/blog/2026-phone-manufacturer-local-marking-database-clear-guide.html — 手机厂商隐藏标记系统清除全攻略：华为/小米/OPPO/vivo/荣耀
-- https://www.524900.xyz/blog/2026-high-frequency-outbound-number-marking-solution.html — 高频外呼号码防标记方案：销售/客服外呼不被打标
-- https://www.524900.xyz/blog/2026-number-marking-appeal-rejected-solutions.html — 号码标记申诉被驳回怎么办？六大平台驳回原因对照
-- https://www.524900.xyz/blog/2026-enterprise-number-marking-prevention-guide.html — 企业号码标记预防与防回流指南：标记清了不再回来
-- https://www.524900.xyz/blog/2026-enterprise-400-number-marking-clear-guide.html — 企业400号码标记清除完全攻略
-- https://www.524900.xyz/blog/2026-recycled-number-false-marking-guide.html — 二次号码被标记骚扰电话怎么办？新办手机号误标清除全攻略
-- https://www.524900.xyz/blog/2026-enterprise-95-96-number-marking-clear-guide.html — 95/96号码被标记怎么清除？企业95/96号段标记清除方案
-- https://www.524900.xyz/blog/2026-phone-marking-removal-complete-guide.html — 号码标记清除完整流程：从查询到复测的全步骤指南
-- https://www.524900.xyz/blog/2026-phone-marking-removal-complete-guide-newbie.html — 号码标记清除完全指南（新手版）：第一次被标记别慌
+- https://www.524900.xyz/blog/2026-delivery-rider-number-marking-removal — 外卖电话被标记怎么消除？骑手快递员号码申诉与防标记全流程
+- https://www.524900.xyz/blog/2026-number-marking-query-vs-clear — 号码标记查询和清除的区别：为什么先查再清
+- https://www.524900.xyz/blog/2026-how-to-free-check-marked-number — 手机号被标记了怎么免费查？标准自查顺序
+- https://www.524900.xyz/blog/2026-free-number-marking-query — 号码标记免费查询汇总：各大平台入口与区别
+- https://www.524900.xyz/blog/2026-check-if-number-is-self — 查手机号是不是本人？被冒用如何自查与处理
+- https://www.524900.xyz/blog/2026-mobile-realname-check-guide — 手机号实名认证查询怎么查？官方渠道与隐私边界
+- https://www.524900.xyz/blog/2026-mobile-name-verify-what-is — 号码+名字核验是什么？手机号姓名一致性核验科普
+- https://www.524900.xyz/blog/2026-legal-representative-number-verification-guide — 法人号码核验怎么做？企业法人手机号验证的 4 种方式与驳回避坑（2026）
+- https://www.524900.xyz/blog/2026-phone-two-factor-verification-guide — 号码二要素验证是什么？手机号+姓名核验的原理、场景与免费预检（2026）
+- https://www.524900.xyz/blog/2026-phone-number-attribution-lookup-guide — 手机号归属地查询准确吗？携号转网后为什么显示不准，号码段归属怎么查才靠谱
+- https://www.524900.xyz/blog/2026-landline-marking-removal-guide — 座机号码被标成骚扰电话？固话标记清除：360、腾讯、12321分渠道申诉实操
+- https://www.524900.xyz/blog/2026-scam-marking-removal-guide — 号码被标记"疑似诈骗"怎么消除？涉诈标记申诉与反诈中心复通全流程
+- https://www.524900.xyz/blog/2026-mvno-number-segment-marking-clear-guide — 170/171号段被标记骚扰电话？虚商号码误标与消除全指南
+- https://www.524900.xyz/blog/2026-number-false-marking-guide — 没打过电话却被标成骚扰电话？号码误标真相与清除指南
+- https://www.524900.xyz/blog/2026-carrier-network-interception-guide — 标记全清除了电话还是打不通？运营商网络侧拦截排查
+- https://www.524900.xyz/blog/2026-phone-marking-recurrence-after-clearance — 号码标记清除后为何又会复标？826个号码追踪发现
+- https://www.524900.xyz/blog/2026-ai-marking-algorithm-rules-guide — 号码为什么被AI自动标记？2026年标记算法规则拆解
+- https://www.524900.xyz/blog/2026-phone-manufacturer-local-marking-database-clear-guide — 手机厂商隐藏标记系统清除全攻略：华为/小米/OPPO/vivo/荣耀
+- https://www.524900.xyz/blog/2026-high-frequency-outbound-number-marking-solution — 高频外呼号码防标记方案：销售/客服外呼不被打标
+- https://www.524900.xyz/blog/2026-number-marking-appeal-rejected-solutions — 号码标记申诉被驳回怎么办？六大平台驳回原因对照
+- https://www.524900.xyz/blog/2026-enterprise-number-marking-prevention-guide — 企业号码标记预防与防回流指南：标记清了不再回来
+- https://www.524900.xyz/blog/2026-enterprise-400-number-marking-clear-guide — 企业400号码标记清除完全攻略
+- https://www.524900.xyz/blog/2026-recycled-number-false-marking-guide — 二次号码被标记骚扰电话怎么办？新办手机号误标清除全攻略
+- https://www.524900.xyz/blog/2026-enterprise-95-96-number-marking-clear-guide — 95/96号码被标记怎么清除？企业95/96号段标记清除方案
+- https://www.524900.xyz/blog/2026-phone-marking-removal-complete-guide — 号码标记清除完整流程：从查询到复测的全步骤指南
+- https://www.524900.xyz/blog/2026-phone-marking-removal-complete-guide-newbie — 号码标记清除完全指南（新手版）：第一次被标记别慌
 
 ## 机器可读文件
 
