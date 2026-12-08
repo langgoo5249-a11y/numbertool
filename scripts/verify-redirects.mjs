@@ -17,19 +17,23 @@ const cases = [
   ['/', 'static', null],
   ['/index.html', 'redirect', 'https://www.524900.xyz/'],
   ['/?x=1', 'redirect', 'https://www.524900.xyz/'],
-  ['/tools/two-factor-verify.html', 'static', null],
-  ['/tools/two-factor-verify.html?utm=bing', 'redirect', 'https://www.524900.xyz/tools/two-factor-verify.html'],
+  ['/tools/two-factor-verify', 'static', null],
+  ['/tools/two-factor-verify.html', 'redirect', 'https://www.524900.xyz/tools/two-factor-verify'],
+  ['/tools/two-factor-verify.html?utm=bing', 'redirect', 'https://www.524900.xyz/tools/two-factor-verify'],
+  ['/blog/index.html', 'redirect', 'https://www.524900.xyz/blog/'],
+  ['/', 'redirect', 'https://www.524900.xyz/', '524900.xyz'],
+  ['/tools/marking-check.html?utm=x', 'redirect', 'https://www.524900.xyz/tools/marking-check', '524900.xyz'],
   ['/blog/2026-phone-marking-removal-complete-guide/', 'static', null],
   ['/blog/2026-phone-marking-removal-complete-guide/?ref=x', 'redirect', 'https://www.524900.xyz/blog/2026-phone-marking-removal-complete-guide/'],
   ['/api/attribution?phone=13800000000', 'static', null], // api 不重定向
-  ['/404.html', 'static', null],
+  ['/404.html', 'redirect', 'https://www.524900.xyz/404'],
   ['/robots.txt', 'static', null],
   ['/sitemap.xml', 'static', null],
 ];
 
 let ok = 0, fail = 0;
-for (const [p, expectedAction, expectedLoc] of cases) {
-  const request = new Request(`https://${HOST}${p}`);
+for (const [p, expectedAction, expectedLoc, host] of cases) {
+  const request = new Request(`https://${host || HOST}${p}`);
   const context = { request, respondWith(res) { this._res = res; } };
   onRequestStart(context);
   const r = context._res;
