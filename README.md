@@ -10,15 +10,15 @@
 | 页面 | 路径 | 说明 |
 |---|---|---|
 | 首页 | `/` | 站点定位、工具入口、做什么与不做什么 |
-| 号码标记自查向导 | `/tools/marking-check.html` | 按号码类型生成待查平台清单，记录结果后输出标记诊断卡 |
-| 申诉材料生成器 | `/tools/marking-clear.html` | 生成可复制的申诉说明文本 + 个人 4 项 / 企业 5 项材料清单 + 驳回自查 |
-| 法人号码核验预检 | `/tools/legal-number-verify.html` | 手机号号段、身份证号校验位（GB 11643）、姓名与企业全称格式预检 |
-| 归属地查询 | `/tools/attribution.html` | 运营商 / 省份 / 城市 / 区号 / 邮编，支持批量 20 个 |
-| 号码标记自查指南 | `/guide/how-to-check.html` | 标记从哪来、为什么清了又回来、查出来先处理哪一个 |
+| 号码标记自查向导 | `/tools/marking-check` | 按号码类型生成待查平台清单，记录结果后输出标记诊断卡 |
+| 申诉材料生成器 | `/tools/marking-clear` | 生成可复制的申诉说明文本 + 个人 4 项 / 企业 5 项材料清单 + 驳回自查 |
+| 法人号码核验预检 | `/tools/legal-number-verify` | 手机号号段、身份证号校验位（GB 11643）、姓名与企业全称格式预检 |
+| 归属地查询 | `/tools/attribution` | 运营商 / 省份 / 城市 / 区号 / 邮编，支持批量 20 个 |
+| 号码标记自查指南 | `/guide/how-to-check` | 标记从哪来、为什么清了又回来、查出来先处理哪一个 |
 | 号码百科（文章列表） | `/blog/` | 17 篇文章的索引，支持按标签筛选 |
-| 号码百科（文章页） | `/blog/<slug>.html` | 按号码类型与场景的深度文章，多数附问答区块 |
-| 常见问题 FAQ | `/faq.html` | 10 个高频问题的问答，含 FAQPage 结构化数据 |
-| 关于本站 | `/about.html` | 数据来源、隐私边界与免责声明 |
+| 号码百科（文章页） | `/blog/<slug>` | 按号码类型与场景的深度文章，多数附问答区块 |
+| 常见问题 FAQ | `/faq` | 10 个高频问题的问答，含 FAQPage 结构化数据 |
+| 关于本站 | `/about` | 数据来源、隐私边界与免责声明 |
 
 站点同时输出 `rss.xml`（号码百科订阅）与 `sitemap.xml`（25 个地址）。
 
@@ -35,7 +35,7 @@ npm i -D marked       # 仅首次：只有本地重新生成文章时才需要 m
 npm run blog          # 重新生成文章页 / FAQ / RSS / sitemap
 ```
 
-**注意**：`npm run blog` 会重写 `public/blog/**`、`public/faq.html`、`public/rss.xml`
+**注意**：`npm run blog` 会重写 `public/blog/**`、`public/faq`、`public/rss.xml`
 与 `public/sitemap.xml`，手改这些文件会在下次生成时被覆盖。要改文章内容请改 `blog-src/*.json`。
 
 新增一篇文章：在 `posts.json` 里加一个 key（即 slug），补 `title/date/excerpt/tags/content`，
@@ -111,13 +111,14 @@ GitHub Actions + wrangler 部署（需要仓库 Secrets：`CLOUDFLARE_API_TOKEN`
 
 ## 注意事项
 
-**域名与 canonical**：站点的 canonical / og:url / sitemap 全部指向 `https://524900.xyz`。
-裸域 `524900.xyz` 在 Cloudflare 边缘有 308 跳转到 www，所以带 www 的版本才是实际提供服务的地址，
-canonical 必须与之一致，否则会被搜索引擎忽略。若要改用裸域，需先在 Cloudflare 移除该跳转规则，
-再同步修改 `scripts/build-blog.mjs`（常量 `ORIGIN`）与各页面头部、`_headers`、`robots.txt` 中的地址。
+**域名与 canonical**：站点的 canonical / og:url / sitemap / 内链全部统一为
+`https://www.524900.xyz` + 无后缀路径（如 `/tools/marking-check`）。2026-12-08 实测：
+裸域与 www 均可直接访问（无主机跳转），`.html` 地址会被 Cloudflare clean URL 跳到无后缀地址，
+故 canonical 必须用无后缀形式，否则指向的是跳转地址。裸域到 www、`.html` 到无后缀、去查询参数的 308 归一由 `functions/_redirects.js`
+钩子完成，多项命中只跳一次。
 
 **旧 URL 跳转**：`public/_redirects` 把上一版站点（部署在 `/zh-CN/` 路径下）的地址 301 到新站对应页面。
-其中博客用 `:slug` 占位符逐篇对应到 `/blog/<slug>.html`，避免旧文章的长尾收录被统一打到首页。
+其中博客用 `:slug` 占位符逐篇对应到 `/blog/<slug>`，避免旧文章的长尾收录被统一打到首页。
 修改站点结构时请一并维护这份规则。
 
 **第三方合作入口**：三个工具页的 `xbh5.open10086.com` 入口为合作方指定链接，
