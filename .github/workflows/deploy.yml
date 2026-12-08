@@ -27,7 +27,8 @@ jobs:
       - name: Deploy to Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          # 账号与 haomachat 同属 zangxixitech.cn 所在 CF 账户；此前 secret 指向的账户无 numbertool 项目，部署报 Project not found
+          CLOUDFLARE_ACCOUNT_ID: f613aea61669133c77d8364ac2e50b66
         run: |
           npx --yes wrangler@4 pages deploy ./dist --project-name=numbertool --branch=main --commit-dirty=true
 
