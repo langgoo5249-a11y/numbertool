@@ -10,30 +10,30 @@
 # 用 :slug 占位符保留每一篇文章的独立地址，避免长尾收录被统一打到首页
 /zh-CN/blog/                                /blog/                                   301
 /zh-CN/blog                                 /blog/                                   301
-/zh-CN/blog/:slug/                          /blog/:slug.html                         301
-/zh-CN/blog/:slug                           /blog/:slug.html                         301
+/zh-CN/blog/:slug/                          /blog/:slug                         301
+/zh-CN/blog/:slug                           /blog/:slug                         301
 
 # ---- 旧站 FAQ → 新站常见问题 ----
-/zh-CN/faq/                                 /faq.html                                301
-/zh-CN/faq                                  /faq.html                                301
+/zh-CN/faq/                                 /faq                                301
+/zh-CN/faq                                  /faq                                301
 
 # ---- 旧站工具页 → 新站工具页 ----
-/zh-CN/tools/marking-check/                 /tools/marking-check.html                301
-/zh-CN/tools/marking-clear/                 /tools/marking-clear.html                301
-/zh-CN/tools/legal-number-verify/           /tools/legal-number-verify.html          301
-/zh-CN/tools/attribution/                   /tools/attribution.html                  301
+/zh-CN/tools/marking-check/                 /tools/marking-check                301
+/zh-CN/tools/marking-clear/                 /tools/marking-clear                301
+/zh-CN/tools/legal-number-verify/           /tools/legal-number-verify          301
+/zh-CN/tools/attribution/                   /tools/attribution                  301
 
 # ---- 旧站指南页 → 内容最接近的新页面 ----
-/zh-CN/guide/landline-marking-clear/        /blog/2026-landline-marking-removal-guide.html   301
-/zh-CN/guide/how-to-check-marking/          /guide/how-to-check.html                 301
-/zh-CN/guide/how-to-clear-marking/          /guide/how-to-check.html                 301
-/zh-CN/guide/                               /guide/how-to-check.html                 301
+/zh-CN/guide/landline-marking-clear/        /blog/2026-landline-marking-removal-guide   301
+/zh-CN/guide/how-to-check-marking/          /guide/how-to-check                 301
+/zh-CN/guide/how-to-clear-marking/          /guide/how-to-check                 301
+/zh-CN/guide/                               /guide/how-to-check                 301
 
 # ---- 旧站其余页面 ----
-/zh-CN/about/                               /about.html                              301
+/zh-CN/about/                               /about                              301
 /zh-CN/tools/                               /                                        301
 /zh-CN/tools/*                              /                                        301
-/zh-CN/guide/*                              /guide/how-to-check.html                 301
+/zh-CN/guide/*                              /guide/how-to-check                 301
 /zh-CN/*                                    /                                        301
 /en-US/*                                    /                                        301
 
