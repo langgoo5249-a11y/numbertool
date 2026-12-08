@@ -56,21 +56,21 @@ const ldScript = (obj) =>
 
 /* 旧站内链 → 新站页面（{p} 为相对根的前缀：blog/ 下是 '../'，根目录下是 ''） */
 const LINK_TABLE = [
-  [/^\/zh-CN\/?$/, '{p}index.html'],
-  [/^\/zh-CN\/tools\/marking-check\/?/, '{p}tools/marking-check.html'],
-  [/^\/zh-CN\/tools\/marking-clear\/?/, '{p}tools/marking-clear.html'],
-  [/^\/zh-CN\/tools\/attribution\/?/, '{p}tools/attribution.html'],
-  [/^\/zh-CN\/tools\/legal-number-verify\/?/, '{p}tools/legal-number-verify.html'],
-  [/^\/zh-CN\/tools\/two-factor-verify\/?/, '{p}tools/two-factor-verify.html'],
-  [/^\/zh-CN\/tools\/name-mobile-check\/?/, '{p}tools/name-mobile-check.html'],
-  [/^\/zh-CN\/tools\/number-auth\/?/, '{p}tools/marking-clear.html'],
-  [/^\/zh-CN\/guide\/how-to-check-marking\/?/, '{p}guide/how-to-check.html'],
-  [/^\/zh-CN\/guide\/how-to-clear-marking\/?/, '{p}guide/how-to-check.html'],
-  [/^\/zh-CN\/guide\/[a-z-]+\/?/, '{p}guide/how-to-check.html'],
-  [/^\/zh-CN\/faq\/?/, '{p}faq.html'],
-  [/^\/zh-CN\/about\/?/, '{p}about.html'],
-  [/^\/zh-CN\/contact\/?/, '{p}about.html'],
-  [/^\/zh-CN\/compare\/[a-z-]+\/?/, '{p}guide/how-to-check.html'],
+  [/^\/zh-CN\/?$/, '{p}./'],
+  [/^\/zh-CN\/tools\/marking-check\/?/, '{p}tools/marking-check'],
+  [/^\/zh-CN\/tools\/marking-clear\/?/, '{p}tools/marking-clear'],
+  [/^\/zh-CN\/tools\/attribution\/?/, '{p}tools/attribution'],
+  [/^\/zh-CN\/tools\/legal-number-verify\/?/, '{p}tools/legal-number-verify'],
+  [/^\/zh-CN\/tools\/two-factor-verify\/?/, '{p}tools/two-factor-verify'],
+  [/^\/zh-CN\/tools\/name-mobile-check\/?/, '{p}tools/name-mobile-check'],
+  [/^\/zh-CN\/tools\/number-auth\/?/, '{p}tools/marking-clear'],
+  [/^\/zh-CN\/guide\/how-to-check-marking\/?/, '{p}guide/how-to-check'],
+  [/^\/zh-CN\/guide\/how-to-clear-marking\/?/, '{p}guide/how-to-check'],
+  [/^\/zh-CN\/guide\/[a-z-]+\/?/, '{p}guide/how-to-check'],
+  [/^\/zh-CN\/faq\/?/, '{p}faq'],
+  [/^\/zh-CN\/about\/?/, '{p}about'],
+  [/^\/zh-CN\/contact\/?/, '{p}about'],
+  [/^\/zh-CN\/compare\/[a-z-]+\/?/, '{p}guide/how-to-check'],
 ];
 
 function rewriteHref(href, p = '../') {
@@ -79,13 +79,13 @@ function rewriteHref(href, p = '../') {
 
   // 旧站博客内链 → 同目录兄弟页
   const blog = href.match(/^\/zh-CN\/blog\/([^/?#]+)\/?(.*)$/);
-  if (blog) return blog[1] + '.html' + (blog[2] || '');
+  if (blog) return blog[1] + (blog[2] || '');
 
   for (const [re, to] of LINK_TABLE) {
     if (re.test(href)) return to.replace('{p}', p);
   }
   // 其余 /zh-CN/... 旧路径统一兜底到自查指南
-  if (href.startsWith('/zh-CN/')) return `${p}guide/how-to-check.html`;
+  if (href.startsWith('/zh-CN/')) return `${p}guide/how-to-check`;
   return href;
 }
 
@@ -139,15 +139,15 @@ function mdToPlain(s) {
 
 /* ---------------- 全站导航 / 页头页脚 ---------------- */
 const NAV_ITEMS = [
-  ['首页', 'index.html'],
-  ['标记自查', 'tools/marking-check.html'],
-  ['标记清除', 'tools/marking-clear.html'],
-  ['二要素验证', 'tools/two-factor-verify.html'],
-  ['法人核验', 'tools/legal-number-verify.html'],
-  ['归属地查询', 'tools/attribution.html'],
-  ['自查指南', 'guide/how-to-check.html'],
+  ['首页', './'],
+  ['标记自查', 'tools/marking-check'],
+  ['标记清除', 'tools/marking-clear'],
+  ['二要素验证', 'tools/two-factor-verify'],
+  ['法人核验', 'tools/legal-number-verify'],
+  ['归属地查询', 'tools/attribution'],
+  ['自查指南', 'guide/how-to-check'],
   ['号码百科', 'blog/'],
-  ['关于本站', 'about.html'],
+  ['关于本站', 'about'],
 ];
 
 function header(p, onKey) {
@@ -157,7 +157,7 @@ function header(p, onKey) {
   }).join('\n');
   return `<header class="site-header">
   <div class="inner">
-    <a class="logo" href="${p}index.html">
+    <a class="logo" href="${p}./">
       <span class="mark">号通</span>
       <span>${BRAND}<small>号码标记查询与清除</small></span>
     </a>
@@ -182,21 +182,21 @@ function footer(p) {
       <div>
         <h4>工具</h4>
         <ul>
-          <li><a href="${p}tools/marking-check.html">号码标记自查</a></li>
-          <li><a href="${p}tools/marking-clear.html">申诉材料生成器</a></li>
-          <li><a href="${p}tools/two-factor-verify.html">号码二要素验证预检</a></li>
-          <li><a href="${p}tools/name-mobile-check.html">号码名字核验预检</a></li>
-          <li><a href="${p}tools/legal-number-verify.html">法人号码核验预检</a></li>
-          <li><a href="${p}tools/attribution.html">归属地查询</a></li>
+          <li><a href="${p}tools/marking-check">号码标记自查</a></li>
+          <li><a href="${p}tools/marking-clear">申诉材料生成器</a></li>
+          <li><a href="${p}tools/two-factor-verify">号码二要素验证预检</a></li>
+          <li><a href="${p}tools/name-mobile-check">号码名字核验预检</a></li>
+          <li><a href="${p}tools/legal-number-verify">法人号码核验预检</a></li>
+          <li><a href="${p}tools/attribution">归属地查询</a></li>
         </ul>
       </div>
       <div>
         <h4>说明</h4>
         <ul>
-          <li><a href="${p}about.html">关于本站与数据来源</a></li>
-          <li><a href="${p}guide/how-to-check.html">号码标记自查指南</a></li>
+          <li><a href="${p}about">关于本站与数据来源</a></li>
+          <li><a href="${p}guide/how-to-check">号码标记自查指南</a></li>
           <li><a href="${p}blog/">号码百科（全部文章）</a></li>
-          <li><a href="${p}faq.html">常见问题 FAQ</a></li>
+          <li><a href="${p}faq">常见问题 FAQ</a></li>
         </ul>
       </div>
     </div>
@@ -301,7 +301,7 @@ function shortTitle(t) {
 let written = [];
 for (const slug of slugs) {
   const post = posts[slug];
-  const url = `${ORIGIN}/blog/${slug}.html`;
+  const url = `${ORIGIN}/blog/${slug}`;
   const dateModified = post.updated || post.date;
   const bodyHtml = renderBody(post.content);
 
@@ -378,7 +378,7 @@ ${post.faq
       <div class="bloglist">
 ${related(slug)
   .map(
-    (r) => `        <a class="bcard" href="${r.slug}.html">
+    (r) => `        <a class="bcard" href="${r.slug}">
           <time class="bdate" datetime="${r.date}">${r.date}</time>
           <h3>${escAttr(r.title)}</h3>
           <p>${escAttr(r.excerpt)}</p>
@@ -396,17 +396,17 @@ ${related(slug)
     ? `
     <nav class="pager" aria-label="上一篇/下一篇">
       ${older
-        ? `<a href="${older}.html"><span>← 更早一篇</span>${escAttr(posts[older].title)}</a>`
-        : '<a class="muted" href="index.html"><span>← 返回</span>号码百科全部文章</a>'}
+        ? `<a href="${older}"><span>← 更早一篇</span>${escAttr(posts[older].title)}</a>`
+        : '<a class="muted" href="./"><span>← 返回</span>号码百科全部文章</a>'}
       ${newer
-        ? `<a class="tr" href="${newer}.html"><span>更新一篇 →</span>${escAttr(posts[newer].title)}</a>`
-        : `<a class="tr" href="index.html"><span>返回 →</span>号码百科全部文章</a>`}
+        ? `<a class="tr" href="${newer}"><span>更新一篇 →</span>${escAttr(posts[newer].title)}</a>`
+        : `<a class="tr" href="./"><span>返回 →</span>号码百科全部文章</a>`}
     </nav>`
     : '';
 
   const body = `
 <div class="article">
-    ${crumbsHtml([['首页', '../index.html'], ['号码百科', './'], [shortTitle(post.title)]]).replace(
+    ${crumbsHtml([['首页', '../index'], ['号码百科', './'], [shortTitle(post.title)]]).replace(
       '<nav class="crumbs"',
       '<nav class="crumbs" style="margin-left:-2px"'
     )}
@@ -422,7 +422,7 @@ ${faqHtml}
 
     <aside class="alert alert-info mt3" aria-label="下一步">
       <strong>下一步：</strong>先查清你的号码在各大平台的实际标记状态，再决定申诉策略。
-      <a href="../tools/marking-check.html">用号码标记自查向导生成清单 →</a>
+      <a href="../tools/marking-check">用号码标记自查向导生成清单 →</a>
       查询免费，站内不存储号码数据。
     </aside>
 
@@ -461,7 +461,7 @@ const allTags = Object.keys(tagCounts).sort(
 
 const listBody = `
 <div class="sect" style="padding-top:0">
-    ${crumbsHtml([['首页', '../index.html'], ['号码百科']])}
+    ${crumbsHtml([['首页', '../index'], ['号码百科']])}
     <h1>号码百科</h1>
     <p class="lead-in">
       号码标记、标记清除、号码认证、归属地查询相关的深度文章，共 ${slugs.length} 篇。
@@ -479,7 +479,7 @@ ${allTags
     <div class="bloglist" id="bloglist">
 ${byDateDesc
   .map(
-    (s) => `      <a class="bcard" href="${s}.html" data-tags="${escAttr(posts[s].tags.join('|'))}">
+    (s) => `      <a class="bcard" href="${s}" data-tags="${escAttr(posts[s].tags.join('|'))}">
         <time class="bdate" datetime="${posts[s].date}">${posts[s].date}</time>
         <h3>${escAttr(posts[s].title)}</h3>
         <p>${escAttr(posts[s].excerpt)}</p>
@@ -504,7 +504,7 @@ const listLd = [
       '@type': 'BlogPosting',
       headline: posts[s].title,
       description: posts[s].excerpt,
-      url: `${ORIGIN}/blog/${s}.html`,
+      url: `${ORIGIN}/blog/${s}`,
       datePublished: posts[s].date,
       dateModified: posts[s].updated || posts[s].date,
       keywords: posts[s].tags.join(','),
@@ -601,7 +601,7 @@ const faqAnswerHtml = (a) => {
 
 const faqBody = `
 <div class="sect" style="padding-top:0">
-    ${crumbsHtml([['首页', 'index.html'], ['常见问题 FAQ']])}
+    ${crumbsHtml([['首页', './'], ['常见问题 FAQ']])}
     <h1>常见问题 FAQ</h1>
     <p class="lead-in">
       关于号码标记查询、标记清除、号码认证、归属地查询的高频问题。回答里给出的渠道与时效，
@@ -619,8 +619,8 @@ ${faqs
     </div>
 
     <div class="alert alert-info mt3">
-      <strong>还有具体问题？</strong>先<a href="tools/marking-check.html">用自查向导查清你的号码被哪几家标了</a>，
-      再按<a href="guide/how-to-check.html">自查指南</a>给出的顺序逐家处理。
+      <strong>还有具体问题？</strong>先<a href="tools/marking-check">用自查向导查清你的号码被哪几家标了</a>，
+      再按<a href="guide/how-to-check">自查指南</a>给出的顺序逐家处理。
       按号码类型（手机 / 座机 / 170 等虚商 / 400 / 95）分类的深度文章在<a href="blog/">号码百科</a>。
     </div>
 
@@ -645,7 +645,7 @@ const faqLd = [
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: '首页', item: `${ORIGIN}/` },
-      { '@type': 'ListItem', position: 2, name: '常见问题 FAQ', item: `${ORIGIN}/faq.html` },
+      { '@type': 'ListItem', position: 2, name: '常见问题 FAQ', item: `${ORIGIN}/faq` },
     ],
   },
 ];
@@ -656,7 +656,7 @@ fs.writeFileSync(
     p: '',
     title: `常见问题 FAQ：号码被标记怎么解除、清除要多久、是否收费 - ${BRAND}`,
     desc: '号码被标记怎么解除？座机标记怎么清除？清除要多久、要不要收费、为何会复标？号码认证与标记清除有何区别？高频问题一次答清。',
-    canonical: `${ORIGIN}/faq.html`,
+    canonical: `${ORIGIN}/faq`,
     ogType: 'website',
     navOn: '',
     keywords: '号码标记清除常见问题,手机号码被标记怎么解除,座机号码标记怎么清除,号码标记清除收费吗,号码认证是什么,号码为何被标记,标记清除后复标',
@@ -689,8 +689,8 @@ ${byDateDesc
   .map(
     (s) => `    <item>
       <title>${escAttr(posts[s].title)}</title>
-      <link>${ORIGIN}/blog/${s}.html</link>
-      <guid isPermaLink="true">${ORIGIN}/blog/${s}.html</guid>
+      <link>${ORIGIN}/blog/${s}</link>
+      <guid isPermaLink="true">${ORIGIN}/blog/${s}</guid>
       <pubDate>${rfc822(posts[s].date)}</pubDate>
       <description>${escAttr(posts[s].excerpt)}</description>
 ${posts[s].tags.map((t) => `      <category>${escAttr(t)}</category>`).join('\n')}
@@ -709,15 +709,15 @@ written.push('rss.xml');
 const staticPages = [
   ['/', latestDate, '1.0', 'daily'],
   ['/blog/', latestDate, '0.9', 'daily'],
-  ['/tools/marking-check.html', '2026-09-29', '0.9', 'monthly'],
-  ['/tools/marking-clear.html', '2026-09-29', '0.9', 'monthly'],
-  ['/tools/two-factor-verify.html', '2026-09-29', '0.9', 'monthly'],
-  ['/tools/name-mobile-check.html', '2026-09-29', '0.9', 'monthly'],
-  ['/tools/legal-number-verify.html', '2026-09-29', '0.8', 'monthly'],
-  ['/tools/attribution.html', '2026-09-29', '0.8', 'monthly'],
-  ['/guide/how-to-check.html', '2026-09-15', '0.8', 'monthly'],
-  ['/faq.html', '2026-09-19', '0.8', 'monthly'],
-  ['/about.html', '2026-09-15', '0.5', 'yearly'],
+  ['/tools/marking-check', '2026-09-29', '0.9', 'monthly'],
+  ['/tools/marking-clear', '2026-09-29', '0.9', 'monthly'],
+  ['/tools/two-factor-verify', '2026-09-29', '0.9', 'monthly'],
+  ['/tools/name-mobile-check', '2026-09-29', '0.9', 'monthly'],
+  ['/tools/legal-number-verify', '2026-09-29', '0.8', 'monthly'],
+  ['/tools/attribution', '2026-09-29', '0.8', 'monthly'],
+  ['/guide/how-to-check', '2026-09-15', '0.8', 'monthly'],
+  ['/faq', '2026-09-19', '0.8', 'monthly'],
+  ['/about', '2026-09-15', '0.5', 'yearly'],
 ];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -735,7 +735,7 @@ ${staticPages
 ${byDateDesc
   .map(
     (s) => `  <url>
-    <loc>${ORIGIN}/blog/${s}.html</loc>
+    <loc>${ORIGIN}/blog/${s}</loc>
     <lastmod>${posts[s].updated || posts[s].date}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -757,7 +757,7 @@ written.push('sitemap.xml');
 
   const cards = latest
     .map(
-      (s) => `      <a class="bcard" href="blog/${s}.html">
+      (s) => `      <a class="bcard" href="blog/${s}">
         <time class="bdate" datetime="${posts[s].date}">${posts[s].date}</time>
         <h3>${escAttr(posts[s].title)}</h3>
         <p>${escAttr(posts[s].excerpt)}</p>
