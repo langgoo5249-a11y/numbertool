@@ -83,6 +83,8 @@ for p in pages:
         if kind == 'skip':
             continue
         full = os.path.join(PUB, target.replace('/', os.sep))
+        if not os.path.isfile(full) and os.path.isfile(full + '.html'):
+            full = full + '.html'  # 无后缀地址对应同名 .html 文件（CF clean URL）
         if not os.path.isfile(full):
             broken.append((page_rel, h, target))
 
@@ -118,7 +120,7 @@ for p in pages:
                 fp = os.path.join(PUB, (path + 'index.html').lstrip('/').replace('/', os.sep))
             else:
                 fp = os.path.join(PUB, path.lstrip('/').replace('/', os.sep))
-            check(os.path.isfile(fp), f'{rel}: canonical 目标文件存在')
+            check(os.path.isfile(fp) or os.path.isfile(fp + '.html'), f'{rel}: canonical 目标文件存在')
     check(bool(re.search(r'<meta name="robots"', s)), f'{rel}: robots meta 存在')
 
 # ---------------------------------------------------------------- 3. JSON-LD
@@ -192,7 +194,7 @@ for u in locs:
         fp = os.path.join(PUB, (path + 'index.html').lstrip('/').replace('/', os.sep))
     else:
         fp = os.path.join(PUB, path.lstrip('/').replace('/', os.sep))
-    check(os.path.isfile(fp), f'sitemap 目标存在: {path or "/"}')
+    check(os.path.isfile(fp) or os.path.isfile(fp + '.html'), f'sitemap 目标存在: {path or "/"}')
 
 # rss 里每条 link 都要能落到文件
 rss = read(os.path.join(PUB, 'rss.xml'))
@@ -201,7 +203,7 @@ blog_items = [re.search(r'<link>([^<]+)</link>', it).group(1) for it in items_xm
 check(len(blog_items) == 38, f'rss 文章条数 = 38（实际 {len(blog_items)}）')
 for u in blog_items:
     fp = os.path.join(PUB, u[len(ORIGIN):].lstrip('/').replace('/', os.sep))
-    check(os.path.isfile(fp), f'rss 目标存在: {u[len(ORIGIN):]}')
+    check(os.path.isfile(fp) or os.path.isfile(fp + '.html'), f'rss 目标存在: {u[len(ORIGIN):]}')
 
 # ---------------------------------------------------------------- 7b. Pages 钩子
 try:
