@@ -46,43 +46,43 @@
     {
       "name": "号码标记自查向导",
       "description": "输入号码判断类型与归属地，生成「该查哪几家平台」的有序清单；填回各平台查询结果后生成标记诊断卡（风险档位、处置优先级、材料提醒）",
-      "url": "https://www.524900.xyz/tools/marking-check.html",
+      "url": "https://www.524900.xyz/tools/marking-check",
       "free": true
     },
     {
       "name": "申诉材料生成器",
       "description": "按场景生成可直接粘贴到各平台申诉表单的说明文本，附个人 4 项 / 企业 5 项材料清单与 8 条常见驳回原因自查",
-      "url": "https://www.524900.xyz/tools/marking-clear.html",
+      "url": "https://www.524900.xyz/tools/marking-clear",
       "free": true
     },
     {
       "name": "号码归属地查询",
       "description": "输入手机号或座机号，查询运营商、归属省份、城市、区号与邮编；接口不可用时降级到内置 798 条号段库，支持批量查询最多 20 个号码",
-      "url": "https://www.524900.xyz/tools/attribution.html",
+      "url": "https://www.524900.xyz/tools/attribution",
       "free": true
     },
     {
       "name": "法人号码核验预检",
       "description": "提交前在浏览器本地完成手机号格式、号段运营商、身份证号校验位（GB 11643 算法）、姓名与企业全称格式预检，附 8 条常见驳回原因自查",
-      "url": "https://www.524900.xyz/tools/legal-number-verify.html",
+      "url": "https://www.524900.xyz/tools/legal-number-verify",
       "free": true
     },
     {
       "name": "号码二要素验证预检",
       "description": "提交前在浏览器本地免费完成手机号格式、号段运营商（含虚商识别）与姓名格式预检；讲清二要素 / 三要素 / 法人核验的边界，输入不上传不存储",
-      "url": "https://www.524900.xyz/tools/two-factor-verify.html",
+      "url": "https://www.524900.xyz/tools/two-factor-verify",
       "free": true
     },
     {
       "name": "号码+名字核验预检",
       "description": "核实对方留下的「号码+名字」是否本人：合规边界、正规核验路径与提交前免费本地预检（浏览器本地校验，不上传不存储）",
-      "url": "https://www.524900.xyz/tools/name-mobile-check.html",
+      "url": "https://www.524900.xyz/tools/name-mobile-check",
       "free": true
     },
     {
       "name": "号码标记自查指南",
       "description": "用真实案例与公开标准说明标记来源机制、为什么「清不掉」，并给出可执行的自查与处置顺序",
-      "url": "https://www.524900.xyz/guide/how-to-check.html",
+      "url": "https://www.524900.xyz/guide/how-to-check",
       "free": true
     }
   ],
