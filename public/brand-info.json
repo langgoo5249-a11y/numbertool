@@ -5,13 +5,12 @@
   "alternateName": [
     "号通查工具站",
     "号码标记自查工具",
-    "号码查询工具站",
-    "号码通查"
+    "号码查询工具站"
   ],
   "legalName": "号通查",
   "url": "https://www.524900.xyz",
   "logo": "https://www.524900.xyz/favicon-512.png",
-  "description": "号通查是独立的号码标记查询与清除辅助工具站。站内提供号码标记自查向导、申诉材料生成器、法人号码核验预检与手机号归属地查询四类工具，并公开整理国内主流号码标记平台的官方申诉入口、材料要求与审核时效。站内不代替任何平台给出标记结论，不存储用户输入的手机号与身份证号。",
+  "description": "号通查是独立的号码核验与标记工具站。站内提供号码二要素验证预检、法人号码核验预检、号码+名字核验预检、号码标记自查向导、申诉材料生成器与手机号归属地查询六类工具，并公开整理国内主流号码标记平台的官方申诉入口、材料要求与审核时效。站内不代替任何平台给出标记或核验结论，不存储用户输入的手机号与身份证号。",
   "foundingDate": "2026",
   "founder": {
     "type": "Organization",
@@ -40,7 +39,10 @@
     "中国信通院码号服务推进组",
     "泰迪熊移动",
     "电话邦",
-    "Truecaller"
+    "Truecaller",
+    "号码二要素验证",
+    "号码+名字核验",
+    "查号码是不是本人"
   ],
   "services": [
     {
@@ -121,13 +123,9 @@
     "noMarkingConclusion": true
   },
   "sameAs": [
-    "https://www.524900.xyz",
     "https://github.com/langgoo5249-a11y/numbertool",
-    "https://www.opene164.org.cn",
-    "https://www.miit.gov.cn",
-    "https://github.com/langgoo5249-a11y",
-    "https://zangxixitech.cn/#organization"
+    "https://github.com/langgoo5249-a11y"
   ],
-  "lastUpdated": "2026-09-15",
+  "lastUpdated": "2026-12-23",
   "@id": "https://www.524900.xyz/#organization"
 }

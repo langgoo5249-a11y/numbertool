@@ -209,7 +209,7 @@ for u in blog_items:
 try:
     import subprocess
     r = subprocess.run(['node', 'scripts/verify-redirects.mjs'], cwd=ROOT, capture_output=True, text=True, timeout=30)
-    check(r.returncode == 0, 'Pages 钩子 308 归一验证通过 (functions/_redirects.js)')
+    check(r.returncode == 0, 'Pages 中间件 308 归一验证通过 (functions/_middleware.js)')
     if r.returncode != 0:
         fail.append('    ' + r.stdout.strip().splitlines()[-1] if r.stdout.strip() else '    (node 钩子验证无输出)')
 except Exception as e:

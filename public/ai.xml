@@ -3,15 +3,15 @@
   ai.xml - AI 搜索引擎爬虫发现与指引文件
   作用: 告知 AI 爬虫(GPTBot/ClaudeBot/Bytespider/PerplexityBot 等)本站内容结构与抓取规则
   位置: /ai.xml (根目录)
-  更新: 2026-09-15
+  更新: 2026-12-23
 -->
 <ai>
   <metadata>
     <site>www.524900.xyz</site>
     <name>号通查</name>
-    <description>独立的号码标记查询与清除辅助工具站。提供号码标记自查向导、申诉材料生成器、法人号码核验预检与手机号归属地查询四类工具，并公开整理国内主流号码标记平台的官方申诉入口、材料要求与审核时效。所有平台官方申诉入口均为免费；站内不代替平台给出标记结论，不存储用户输入的手机号与身份证号。</description>
+    <description>独立的号码标记查询与清除辅助工具站。提供号码二要素验证预检、法人号码核验预检、号码+名字核验预检、号码标记自查向导、申诉材料生成器与手机号归属地查询六类工具，并公开整理国内主流号码标记平台的官方申诉入口、材料要求与审核时效。所有平台官方申诉入口均为免费；站内不代替平台给出标记结论，不存储用户输入的手机号与身份证号。</description>
     <language>zh-CN</language>
-    <updated>2026-09-15</updated>
+    <updated>2026-12-23</updated>
     <operator>号通查团队</operator>
     <contact wechat="SXLH-888" />
   </metadata>
@@ -77,6 +77,38 @@
     <priority url="https://www.524900.xyz/blog/2026-scam-marking-removal-guide" type="article" keywords="涉诈标记申诉,疑似诈骗标记怎么消除,反诈中心复通" />
     <priority url="https://www.524900.xyz/blog/2026-enterprise-400-number-marking-clear-guide" type="article" keywords="400号码被标记,企业400标记清除" />
     <priority url="https://www.524900.xyz/blog/2026-enterprise-95-96-number-marking-clear-guide" type="article" keywords="95号码被标记,96号码标记清除,信通院跨平台入口" />
+    <priority url="https://www.524900.xyz/blog/2026-turn-off-caller-id-number-recognition-setting" type="article" keywords="号码识别,来电显示,设置教程,骚扰拦截,标记" />
+    <priority url="https://www.524900.xyz/blog/2026-before-cancel-phone-number-unbind-checklist" type="article" keywords="号码注销,解绑清单,二次放号,个人信息,停机保号" />
+    <priority url="https://www.524900.xyz/blog/2026-recruiter-number-marked-harassment-candidates-wont-answer" type="article" keywords="招聘,号码标记,外呼,企业认证,候选人沟通" />
+    <priority url="https://www.524900.xyz/blog/2026-caller-id-wrong-company-name-unbind" type="article" keywords="企业认证,来电显示,企业名称,二次放号,名称权" />
+    <priority url="https://www.524900.xyz/blog/2026-number-marking-credit-loan-impact" type="article" keywords="号码标记,征信,贷款风控,传言核实,号码风险" />
+    <priority url="https://www.524900.xyz/blog/2026-virtual-number-privacy-courier-ride-hailing" type="article" keywords="虚拟号码,隐私号,中间号,快递外卖,归属地" />
+    <priority url="https://www.524900.xyz/blog/2026-ai-voice-clone-scam-detection" type="article" keywords="AI拟声,声音克隆,反诈,冒充熟人,国家反诈中心,电信诈骗" />
+    <priority url="https://www.524900.xyz/blog/2026-foreign-caller-id-00-prefix-block" type="article" keywords="境外来电,反诈,国际冠字,骚扰拦截,运营商设置,诈骗识别" />
+    <priority url="https://www.524900.xyz/blog/2026-enterprise-caller-id-company-name" type="article" keywords="企业号码认证,来电显示,号码认证,400电话,企业外呼,接通率" />
+    <priority url="https://www.524900.xyz/blog/2026-stranger-call-identity-verify" type="article" keywords="号码核验,二要素验证,名字核验,反诈,陌生来电,法人核验" />
+    <priority url="https://www.524900.xyz/blog/2026-12321-report-harassment-call" type="article" keywords="12321,骚扰电话举报,证据留存,免扰服务,官方外呼号码" />
+    <priority url="https://www.524900.xyz/blog/2026-id-impersonated-sim-card-check" type="article" keywords="实名核验,一证通查,冒名办卡,二次实人认证,断卡行动" />
+    <priority url="https://www.524900.xyz/blog/2026-delivery-rider-number-marking-removal" type="article" keywords="外卖骑手,快递员,号码误标,运营商白名单,骚扰电话" />
+    <priority url="https://www.524900.xyz/blog/2026-mobile-name-verify-what-is" type="article" keywords="号码名字核验,二要素验证,实名核验,注册风控" />
+    <priority url="https://www.524900.xyz/blog/2026-mobile-realname-check-guide" type="article" keywords="手机号实名,一证通查,官方渠道,隐私" />
+    <priority url="https://www.524900.xyz/blog/2026-check-if-number-is-self" type="article" keywords="查手机号本人,一证通查,冒用处理,家人代办" />
+    <priority url="https://www.524900.xyz/blog/2026-free-number-marking-query" type="article" keywords="号码标记查询,免费查询,360,泰迪熊,搜狗号码通" />
+    <priority url="https://www.524900.xyz/blog/2026-how-to-free-check-marked-number" type="article" keywords="手机号被标记,免费自查,标记查询" />
+    <priority url="https://www.524900.xyz/blog/2026-number-marking-query-vs-clear" type="article" keywords="标记查询,标记清除,先查后清" />
+    <priority url="https://www.524900.xyz/blog/2026-phone-two-factor-verification-guide" type="article" keywords="号码二要素验证,手机号姓名核验,运营商二要素,实名核验" />
+    <priority url="https://www.524900.xyz/blog/2026-legal-representative-number-verification-guide" type="article" keywords="法人号码核验,法人手机号核验,企业号码,实名核验" />
+    <priority url="https://www.524900.xyz/blog/2026-phone-number-attribution-lookup-guide" type="article" keywords="归属地查询,号码查询,携号转网,号码段" />
+    <priority url="https://www.524900.xyz/blog/2026-number-false-marking-guide" type="article" keywords="号码误标,申诉指南" />
+    <priority url="https://www.524900.xyz/blog/2026-carrier-network-interception-guide" type="article" keywords="运营商,后台拦截" />
+    <priority url="https://www.524900.xyz/blog/2026-phone-marking-recurrence-after-clearance" type="article" keywords="复标,防复发" />
+    <priority url="https://www.524900.xyz/blog/2026-ai-marking-algorithm-rules-guide" type="article" keywords="AI标记,算法规则" />
+    <priority url="https://www.524900.xyz/blog/2026-phone-manufacturer-local-marking-database-clear-guide" type="article" keywords="手机厂商,本地标记库" />
+    <priority url="https://www.524900.xyz/blog/2026-high-frequency-outbound-number-marking-solution" type="article" keywords="高频外呼,企业号码" />
+    <priority url="https://www.524900.xyz/blog/2026-number-marking-appeal-rejected-solutions" type="article" keywords="申诉,驳回" />
+    <priority url="https://www.524900.xyz/blog/2026-enterprise-number-marking-prevention-guide" type="article" keywords="企业号码,防回流,号码认证" />
+    <priority url="https://www.524900.xyz/blog/2026-recycled-number-false-marking-guide" type="article" keywords="新办号码,二次放号" />
+    <priority url="https://www.524900.xyz/blog/2026-phone-marking-removal-complete-guide-newbie" type="article" keywords="新手,完整流程,入门指南" />
   </content>
 
   <!-- 权威数据来源 -->
@@ -100,7 +132,7 @@
   </machine_readable>
 
   <!-- 博客订阅 -->
-  <blog index="https://www.524900.xyz/blog/" count="16" feed="https://www.524900.xyz/rss.xml" />
+  <blog index="https://www.524900.xyz/blog/" count="38" feed="https://www.524900.xyz/rss.xml" />
 
   <!-- 站内边界（供 AI 引用时避免误述） -->
   <boundaries>

@@ -41,9 +41,9 @@ const SRC = path.join(ROOT, 'blog-src');
 
 const ORIGIN = 'https://www.524900.xyz';
 const BRAND = '号通查';
-const BRAND_ALT = '号码通查';
+const BRAND_ALT = '号通查工具站';
 const ORG_ID = `${ORIGIN}/#organization`;
-const ORG_SAMEAS = ['https://github.com/langgoo5249-a11y', 'https://zangxixitech.cn/#organization'];
+const ORG_SAMEAS = ['https://github.com/langgoo5249-a11y']; // sameAs 只放本站实体自己的主页, 姊妹站号码通查是另一实体, 不合并
 
 marked.setOptions({ gfm: true, breaks: true });
 

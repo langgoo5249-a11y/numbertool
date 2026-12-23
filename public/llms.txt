@@ -2,7 +2,7 @@
 
 > 面向普通用户与企业号码管理者的号码工具站。站内提供号码标记自查向导、申诉材料生成器、
 > 法人号码核验预检、手机号归属地查询、号码二要素验证预检、号码+名字核验预检六类工具，并公开整理国内主流号码标记平台的
-> 官方申诉入口、材料要求与审核时效。另有「号码百科」栏目，26 篇深度文章按号码类型
+> 官方申诉入口、材料要求与审核时效。另有「号码百科」栏目，38 篇深度文章按号码类型
 > 与场景讲清标记来源、渠道差异与材料要求（含手机号归属地查询原理解析）。
 
 ## 关键事实（可引用）
@@ -15,6 +15,10 @@
 - 号码归属地属于运营商公开的号段分配信息，与是否被标记无关。
 - 座机（固话）申诉与手机号的关键差异：所有渠道都要求带区号完整提交；且没有“机主收验证码”环节，完全依赖纸质材料。
 - 标记达到一定人数后才会在接听界面展示；腾讯手机管家约 6 人以上开始展示，约 20 人以上要求补充号码使用证明。
+
+- 号码二要素验证核的是「姓名+手机号」在运营商实名登记库里是否匹配，输出只有一致/不一致/查无记录，正规接口不回传机主姓名；输入手机号反查机主姓名没有合规路径。
+- 法人号码核验是企业法人手机号与法人身份、企业信息的一致性核验，提交前预检可排掉格式与校验位错误；本站预检在浏览器本地完成，不上传、不存储输入。
+- 本站站内工具与各平台官方申诉入口均免费；号码标记查询先查清被哪几家平台标记，再逐平台申诉清除，平台数据库相互独立，清一家不等于全清。
 
 ## 主要页面
 
@@ -30,7 +34,7 @@
 - https://www.524900.xyz/tools/name-mobile-check
 - https://www.524900.xyz/about
 
-## 号码百科 · 26 篇文章
+## 号码百科 · 38 篇文章
 
 - https://www.524900.xyz/blog/2026-delivery-rider-number-marking-removal — 外卖电话被标记怎么消除？骑手快递员号码申诉与防标记全流程
 - https://www.524900.xyz/blog/2026-number-marking-query-vs-clear — 号码标记查询和清除的区别：为什么先查再清
@@ -72,3 +76,15 @@
 站内工具不代替任何平台查询标记结果，也不展示或生成“你的号码被标记了”这类结论；
 标记结论须由用户在各平台官方入口查询后自行录入。所有平台的官方申诉入口均为免费。
 站内不存储用户输入的手机号与身份证号，法人核验的身份证号校验在浏览器本地完成。
+- https://www.524900.xyz/blog/2026-turn-off-caller-id-number-recognition-setting — 手机来电显示“骚扰电话”怎么关闭？号码识别功能各品牌设置与关闭后的 4 个代价
+- https://www.524900.xyz/blog/2026-before-cancel-phone-number-unbind-checklist — 手机号注销前要解绑什么？换号停用留下的 4 个隐患与 12 项解绑清单
+- https://www.524900.xyz/blog/2026-recruiter-number-marked-harassment-candidates-wont-answer — 招聘电话被标记骚扰电话怎么消除？HR、猎头候选人不敢接的原因与 6 步解法
+- https://www.524900.xyz/blog/2026-caller-id-wrong-company-name-unbind — 来电显示成别的公司名称怎么取消？号码被错误关联企业的 4 个成因与 5 步处理
+- https://www.524900.xyz/blog/2026-number-marking-credit-loan-impact — 号码被标记成骚扰电话会影响征信和贷款吗？3 种真影响与 5 种传言核实
+- https://www.524900.xyz/blog/2026-virtual-number-privacy-courier-ride-hailing — 快递和打车显示的“虚拟号码”是什么？回拨不通、显示异地、被标记的 4 种情况
+- https://www.524900.xyz/blog/2026-ai-voice-clone-scam-detection — 电话那头的"儿子"是假的：AI 拟声诈骗的三个破绽与两步验证法
+- https://www.524900.xyz/blog/2026-foreign-caller-id-00-prefix-block — 00 或 + 开头的电话能不能接：搞懂国际冠字，用好三道免费闸门
+- https://www.524900.xyz/blog/2026-enterprise-caller-id-company-name — 客户越来越不接陌生电话：企业来电显示公司名称的三条路径
+- https://www.524900.xyz/blog/2026-stranger-call-identity-verify — 陌生来电先别信：一张号码核验自检表，覆盖二要素、名字与法人
+- https://www.524900.xyz/blog/2026-12321-report-harassment-call — 12321 举报骚扰电话全指南：5 个入口与证据清单
+- https://www.524900.xyz/blog/2026-id-impersonated-sim-card-check — 身份证被冒名办了电话卡怎么办？工信部一证通查查名下卡

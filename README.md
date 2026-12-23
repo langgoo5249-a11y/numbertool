@@ -114,7 +114,7 @@ GitHub Actions + wrangler 部署（需要仓库 Secrets：`CLOUDFLARE_API_TOKEN`
 **域名与 canonical**：站点的 canonical / og:url / sitemap / 内链全部统一为
 `https://www.524900.xyz` + 无后缀路径（如 `/tools/marking-check`）。2026-12-08 实测：
 裸域与 www 均可直接访问（无主机跳转），`.html` 地址会被 Cloudflare clean URL 跳到无后缀地址，
-故 canonical 必须用无后缀形式，否则指向的是跳转地址。裸域到 www、`.html` 到无后缀、去查询参数的 308 归一由 `functions/_redirects.js`
+故 canonical 必须用无后缀形式，否则指向的是跳转地址。裸域到 www、`.html` 到无后缀、去查询参数的 308 归一由 `functions/_middleware.js`
 钩子完成，多项命中只跳一次。
 
 **旧 URL 跳转**：`public/_redirects` 把上一版站点（部署在 `/zh-CN/` 路径下）的地址 301 到新站对应页面。

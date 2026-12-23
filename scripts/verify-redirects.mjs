@@ -1,14 +1,14 @@
-// 本地模拟 Cloudflare Pages 钩子，验证 functions/_redirects.js 的 308 重定向行为
+// 本地模拟 Cloudflare Pages 钩子，验证 functions/_middleware.js 的 308 重定向行为
 // 不修改任何文件；只读取并测试钩子逻辑，输出期望结果。
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const src = readFileSync(path.join(here, '..', 'functions', '_redirects.js'), 'utf8');
+const src = readFileSync(path.join(here, '..', 'functions', '_middleware.js'), 'utf8');
 
-// 把 onRequestStart 暴露成可测函数：把 export 去掉，eval 一段
-const stripped = src.replace('export function onRequestStart', 'globalThis.onRequestStart = function onRequestStart');
+// 把 onRequest 暴露成可测函数：把 export 去掉，eval 一段
+const stripped = src.replace('export async function onRequest', 'globalThis.onRequest = async function onRequest');
 new Function(stripped)();
 
 const HOST = 'www.524900.xyz';
@@ -34,9 +34,8 @@ const cases = [
 let ok = 0, fail = 0;
 for (const [p, expectedAction, expectedLoc, host] of cases) {
   const request = new Request(`https://${host || HOST}${p}`);
-  const context = { request, respondWith(res) { this._res = res; } };
-  onRequestStart(context);
-  const r = context._res;
+  const context = { request, next: async () => null };
+  const r = await onRequest(context);
   if (!r) {
     if (expectedAction === 'static') { ok++; console.log(`✓ ${p} → 无响应(交给静态托管) [OK]`); }
     else { fail++; console.log(`✗ ${p} → 期望 redirect 但无响应 [FAIL]`); }

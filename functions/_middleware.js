@@ -1,4 +1,4 @@
-// Cloudflare Pages 钩子：308 重定向归一，避免爬虫浪费抓取配额
+// Cloudflare Pages 中间件：308 重定向归一，避免爬虫浪费抓取配额
 // 规范地址：https://www.524900.xyz + 无后缀路径（如 /tools/marking-check）
 // 归一来源：
 //  1. 裸域 524900.xyz → www.524900.xyz（主机归一）
@@ -7,8 +7,11 @@
 //  4. /path?any=param → 去掉参数（参数 URL 与原页内容一致，是重复内容）
 // 多项同时命中时只跳一次，直接落到规范地址，避免重定向链。
 // 308 是"永久+保留方法"状态码；对爬虫而言，等价于"请只用规范 URL"。
+// 注意：Pages Functions 的中间件入口是 _middleware.js 的 onRequest；
+// 旧版 functions/_redirects.js 的 onRequestStart 不是 Pages 钩子，从未生效
+// （裸域与带参 URL 一直 200，2026-12-23 体检实测后改到这里）。
 
-export function onRequestStart(context) {
+export async function onRequest(context) {
   const { request } = context;
   const url = new URL(request.url);
   let host = url.host;
@@ -39,11 +42,10 @@ export function onRequestStart(context) {
   }
 
   if (changed) {
-    context.respondWith(
-      new Response(null, {
-        status: 308,
-        headers: { Location: `https://${host}${pathname || '/'}${search}` }
-      })
-    );
+    return new Response(null, {
+      status: 308,
+      headers: { Location: `https://${host}${pathname || '/'}${search}` }
+    });
   }
+  return context.next();
 }
