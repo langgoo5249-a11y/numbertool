@@ -1,4 +1,4 @@
-name: Deploy to Cloudflare Pages
+name: Build check & IndexNow (deploy via Cloudflare Git integration)
 
 on:
   push:
@@ -24,12 +24,8 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: Deploy to Cloudflare Pages
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          npx --yes wrangler@4 pages deploy ./dist --project-name=numbertool --branch=main --commit-dirty=true
+      # 部署由另一个 CF 账号的 Git 集成自动完成(push main 即上线, 2026-12-23 老大确认并实测);
+      # Actions 里不再用 wrangler 部署(密钥所在账户无此项目, 旧步骤必报 Project not found 且挡住 IndexNow)。
 
       # ── 通知搜索引擎: 本次发布的 URL 新增 / 修改 / 删除 ──
       # 本站页面源码就在 public/ 下(build 只做拷贝), 所以直接用 git diff
