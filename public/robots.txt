@@ -190,6 +190,7 @@ Allow: /
 # 站点地图与主机声明
 # ==========================================================================
 Sitemap: https://www.524900.xyz/sitemap.xml
+Sitemap: https://www.524900.xyz/sitemap-index.xml
 
 # 权威主机声明：全站 canonical 使用 www 版本，帮必应等避免 www/裸域重复抓取。
 Host: www.524900.xyz
