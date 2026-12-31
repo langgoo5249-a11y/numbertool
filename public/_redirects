@@ -6,6 +6,20 @@
 /zh-CN/                                     /                                        301
 /zh-CN                                      /                                        301
 
+# ---- 旧博客 slug 落 404 第二批（必应热门页实测，2026-12-31）----
+/blog/how-to-check-marking                  /guide/how-to-check 301
+/zh-CN/blog/how-to-check-marking/           /guide/how-to-check 301
+/zh-CN/blog/how-to-check-marking            /guide/how-to-check 301
+/blog/appeal-rejected                       /blog/2026-number-marking-appeal-rejected-solutions 301
+/zh-CN/blog/appeal-rejected/                /blog/2026-number-marking-appeal-rejected-solutions 301
+/zh-CN/blog/appeal-rejected                 /blog/2026-number-marking-appeal-rejected-solutions 301
+/blog/legal-representative-phone-marking    /blog/2026-legal-representative-number-verification-guide 301
+/zh-CN/blog/legal-representative-phone-marking/ /blog/2026-legal-representative-number-verification-guide 301
+/zh-CN/blog/legal-representative-phone-marking  /blog/2026-legal-representative-number-verification-guide 301
+/blog/ons-uk-phone-number                   / 301
+/zh-CN/blog/ons-uk-phone-number/            / 301
+/zh-CN/blog/ons-uk-phone-number             / 301
+
 # ---- 旧博客 slug 无 2026- 前缀、通配映射会落 404 的两篇（必应仍有展示，2026-12-30 实测）----
 /zh-CN/blog/marking-appeal-guide/           /blog/2026-number-marking-appeal-rejected-solutions 301
 /zh-CN/blog/marking-appeal-guide            /blog/2026-number-marking-appeal-rejected-solutions 301
